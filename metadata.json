@@ -1,0 +1,6 @@
+{
+  "name": "RespaQuest",
+  "description": "An interactive graph-based educational game for exploring and diagnosing respiratory diseases based on high-yield pathology notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
